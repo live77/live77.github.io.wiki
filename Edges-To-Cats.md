@@ -14,7 +14,7 @@ It’s very simple to use, just do your best to sketch something that looks remo
 
 ## Privacy Policy
 
-lively77 built the Edges To Cats app as a Freemium app. This SERVICE is provided by lively77 at no cost and is intended for use as is.
+lively77 built the Edges To Cats app. This SERVICE is provided by lively77 at no cost and is intended for use as is.
 
 This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
 

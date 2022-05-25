@@ -2,6 +2,10 @@
 
 What Is Deep Dream? Deep Dream is a computer vision program created by Google engineer Alexander Mordvintsev. It employs a convolutional neural network to detect and intensify patterns in images via algorithmic pareidolia, thus creating a dream-like hallucinogenic appearance in the deliberately over-processed images.
 
+## Model
+
+"Very Deep Convolutional Networks For Large-Scale Image Recognition" <https://arxiv.org/pdf/1409.1556.pdf>
+
 ## Privacy Policy
 
 lively77 built the AI Dream app as a Freemium app. This SERVICE is provided by lively77 at no cost and is intended for use as is.
